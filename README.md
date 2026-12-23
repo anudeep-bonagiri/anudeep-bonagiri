@@ -25,6 +25,7 @@ I build agentic AI systems, then measure whether they actually work. Most of wha
 - 🧠 **Researcher @ CARE AI Lab** · LLM hallucination behavior and RAG reliability
 - 🏆 **Grand Prize** · $35,000 Draper Data Science Business Plan Competition (April 2026)
 - 🌍 **Global Finalist** · Red Bull Basement, top 0.4% of 15,000+ applicants
+- 🥈 **2nd Place** · Durable Agents Hack Day, San Francisco (RevokeGraph, December 2026)
 - 🏁 **1st Place** · Code Quantum Hackathon (Runner Copilot, F1 telemetry analyzer)
 - 📫 **Open to AI/ML and software engineering internships**
 
@@ -34,6 +35,7 @@ I build agentic AI systems, then measure whether they actually work. Most of wha
 
 | Project | What it is |
 | :--- | :--- |
+| **[RevokeGraph](https://github.com/anudeep-bonagiri/revokegraph)** | When someone gets phished, it finds every shared key they could read and replaces each one, and it finishes even if the agent is **killed halfway**. One durable workflow with idempotent writes, tested by killing the run at all 20 write steps. 2nd place at Durable Agents Hack Day. [Live demo](https://revokegraph.vercel.app) |
 | **[Interview Insight Search](https://github.com/anudeep-bonagiri/interview-insight-search)** `MIT` | Semantic search and grounded synthesis over interview transcripts. Hybrid BM25 + embedding retrieval with Reciprocal Rank Fusion, timestamp-level citations, and a labeled eval set (recall@k, MRR, nDCG) that **fails CI when retrieval quality regresses**. [Live demo](https://interview-insight-search.streamlit.app) |
 | **[Provenance Guard](https://github.com/anudeep-bonagiri/provenance-guard)** `MIT` | AI-content provenance backend combining an LLM classifier, stylometry, and lexical signals. Conflict-aware confidence calibration and asymmetric thresholds avoid falsely accusing human writers, and every decision lands in a structured audit log with an appeal path. |
 | **[Sync AI](https://github.com/anudeep-bonagiri/self-healing-network)** `MIT` | Self-healing network intelligence that detects anomalies, predicts failures, and autonomously remediates them through multi-agent reasoning over live telemetry. Built at HackUTD 2025. |
